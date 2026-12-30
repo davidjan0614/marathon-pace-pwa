@@ -1,0 +1,35 @@
+{
+  "id": "./",
+  "name": "馬拉松配速計算器",
+  "short_name": "配速計算器",
+  "description": "離線可用的繁體中文馬拉松配速計算器，支援 5K、10K、半馬、全馬與自訂距離，快速換算配速、跑步機時速與完賽時間。",
+  "lang": "zh-Hant",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090d16",
+  "theme_color": "#090d16",
+  "categories": ["sports", "health", "fitness", "utilities"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
